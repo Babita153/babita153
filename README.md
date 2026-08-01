@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Babita 
 
-📱 React Native Developer | Frontend Developer | JavaScript | Firebase | Node.js | Express.js| MongoDB | REST APIs 
+📱 React Native Developer | Frontend Developer | JavaScript | Firebase | Node.js | Express.js| MongoDB | REST APIs                                       
 🎓 B.Tech CSE Student at JMIT, Haryana  
 
 ## 🌟 Featured Projects
