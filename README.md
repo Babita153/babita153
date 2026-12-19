@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Babita Mittal!
+# 👋 Hi, I'm Babita!
 
 💻 **React Native Developer | Frontend Developer**
 🎓 **B.Tech in Computer Science & Engineering** – JMIT, Haryana
